@@ -4,7 +4,7 @@
 pkgname=device-xiaomi-lisa
 pkgdesc="Xiaomi 11 Lite 5G NE / 11 LE"
 pkgver=1
-pkgrel=2
+pkgrel=7
 url="https://postmarketos.org"
 license="MIT"
 arch="aarch64"
@@ -18,14 +18,16 @@ depends="
 	firmware-xiaomi-lisa-sensors
 	firmware-xiaomi-lisa-vpu
 	firmware-xiaomi-lisa-wpss
+        linux-firmware-qcom
 	firmware-qcom-adreno-a660
+        linux-firmware-ath11k
 	linux-firmware-qca
 	linux-postmarketos-qcom-sc7280
 	make-dynpart-mappings
-	mkbootimg
+	android-tools
 	postmarketos-base
-	soc-qcom-sc7280
-	soc-qcom-sc7280-qbootctl
+	soc-qcom
+	soc-qcom-qbootctl
 "
 makedepends="devicepkg-dev"
 source="
