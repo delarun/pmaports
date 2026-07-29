@@ -1,0 +1,32 @@
+# Reference: <https://postmarketos.org/devicepkg>
+maintainer="Del'aRun <00vopoj00@gmail.com>"
+pkgname=device-xiaomi-merlin-mainline
+pkgdesc="Xiaomi Redmi Note 9 (mainline)"
+pkgver=2
+pkgrel=1
+url="https://postmarketos.org"
+license="MIT"
+arch="aarch64"
+options="!check !archcheck"
+depends="
+	linux-postmarketos-mediatek-mt6768
+	mkbootimg
+	postmarketos-base
+"
+makedepends="devicepkg-dev"
+source="
+	deviceinfo
+	kernel-cmdline.conf
+"
+
+build() {
+	devicepkg_build $startdir $pkgname
+}
+
+package() {
+	devicepkg_package $startdir $pkgname
+}
+sha512sums="
+fc4050ebcc6c36975a6893d8ae2303834fc1c0cf6e6cda74b39c9c4f7bacff3932e61077b7e5c7133475e4026a3cf117d9cb06245142700fa628345a9191f21c  deviceinfo
+7c7142f4fbae4424d81db4b90225aac4c5cd29e1e6fc3a518d5371a7d3a0cda0b6c0ba42822e1c75afe7e9e88834e7c42ca75e2a05490a478dd133ac664ad029  kernel-cmdline.conf
+"
