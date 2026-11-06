@@ -2,7 +2,7 @@ maintainer="Luca Weiss <luca@lucaweiss.eu>"
 _flavor="postmarketos-qcom-sc7280"
 pkgname=linux-$_flavor
 pkgver=7.1.2
-pkgrel=7
+pkgrel=8
 pkgdesc="Mainline Kernel fork for SC7280/SM7325/QCM6490 devices"
 arch="aarch64"
 _carch="arm64"
@@ -74,5 +74,5 @@ package() {
 
 sha512sums="
 056118544a8214acc283f848e5adc1746e90c99d65fed8c6fcc07c5ffd6ae252347605a6111f63de031e82dbbe89e21b09d053c823c675483bc32b904f964b90  linux-v7.1.2-sc7280.tar.gz
-b8714ed419dd93b6f7d5ed320361a272c4bedfa5ab650d6a34374f16c309af15bb403b1d580e0833b74f1b679b75c8e7402973cfd151e00ff1f85467b8e3889d  config-postmarketos-qcom-sc7280.aarch64
+f33d2e5e3b1b0e880251479c9d0f38603fd89d0e6e408a767d107ff3ebe7dc7f51ccf64ac5f6ffc10db2258977addc41f06510d19340867871f77ebcd0b4a54c  config-postmarketos-qcom-sc7280.aarch64
 "
