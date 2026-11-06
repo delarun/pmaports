@@ -3,8 +3,8 @@
 maintainer="Abdullah AL Shohag <HackerShohag@outlook.com>"
 _flavor="postmarketos-mediatek-mt6768"
 pkgname=linux-$_flavor
-pkgver=6.16.0
-pkgrel=5
+pkgver=6.18.0
+pkgrel=12
 _commit="781287a2e573dc9bb85a1bc90b86a94f58671853"
 pkgdesc="Mainline Kernel fork for MT6768-based devices"
 arch="aarch64"
@@ -66,5 +66,5 @@ package() {
 
 sha512sums="
 4dbce2873a545d35199a6b328915f3bb548ff4df41ebf1d5530cbfeb68faa802b028605a707f6aef806f3bfdb1d965f87b6c82b2fb25530fbd88e8fb36554ac6  linux-781287a2e573dc9bb85a1bc90b86a94f58671853.tar.gz
-4d30e11ef402a4b19f84fd07b2e60c9c5a3abe20b9ca10f5802877f58c814a141d8690e6790caf68351b9c8b60f6e1c0fff49a5b611228b5089dac3171230b58  config-postmarketos-mediatek-mt6768.aarch64
+535e35ab7009c7aa452fc3b4d2e04e520359c3abd96ac9c6ca4857cdd61c02e6d50f549881c87185b047a5c5d79b1c521376c96f03fe40365fb3b0c294f36dfe  config-postmarketos-mediatek-mt6768.aarch64
 "
